@@ -1,0 +1,37 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+#questions{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 800px;
+    height: auto;
+}
+
+#question{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 400px;
+    background-color: aquamarine;
+    margin: 5px 5px 5px 5px;
+}
+
+#answers{
+    display: flex;
+    justify-content: start;
+    width: 200px;
+    height: 50px;
+    margin: 5px 5px 2px 2px;
+}
+
+#answers:hover{
+    background-color: blue;
+}
